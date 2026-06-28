@@ -2,6 +2,8 @@
 
 ## Overview
 
+📄 **Project Document:** [RACI_Matrix.pdf](RACI_Matrix.pdf)
+
 This project demonstrates the use of the **RACI (Responsible, Accountable, Consulted, Informed)** framework to define roles and responsibilities within a data analytics team.
 
 The matrix illustrates how common data professionals collaborate throughout an analytics project and highlights how responsibilities are assigned across key project tasks.
